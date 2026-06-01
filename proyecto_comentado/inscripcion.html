@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>inscripciones</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700&family=Poppins:wght@700&family=Raleway:wght@700&family=Rubik:wght@700&family=Lexend:wght@700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+
+    .fondo{
+        background-image: url("./imagenes/imagen\ fondo\ inicio.jpg");
+        background-size: cover;
+        background-position: center;
+        height: 500px;
+    }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="row">
+            <div class="col-sm-12 col-md-6 col-lg-6 col-xl-6">
+                <img src="./imagenes/logo.png" alt="logo conecta mayor" style="height: 180px; width: 360px">
+            </div>
+            <div class="col-sm-12 col-md-6 col-lg-6 col-xl-6 d-flex align-items-center justify-content-end">
+            <nav class="nav p-4" style="font-family: 'Lexend', sans-serif;">
+                <a class="nav-link active" href="index.html" style="font-size: 2.1rem;">Inicio</a>
+                <a class="nav-link" href="nosotros.html" style="font-size: 2.1rem;">Nosotros</a>
+                <a class="nav-link" href="inscripcion.html" style="font-size: 2.1rem;">Inscripcion</a>
+                <a class="nav-link" href="Clases.html" style="font-size: 2.1rem;">Clases</a>
+                <a class="nav-link" href="mi_perfil.html" style="font-size: 2.1rem;">Mi perfil</a>
+            </nav>
+            </div>
+        </div>
+    </header>
+    <main> 
+        <div class="container" >
+                <div class="col-sm-12 col-md-12 col-lg-12 col-xl-12 pb-3 text-center "><h1>Registrate para acceder a las clases</h1></div>
+                <form class="row g-3" id="formRegistro">
+                    <div class="col-md-6">
+                        <label for="inputNombre" class="form-label">Nombre completo</label>
+                        <input type="text" class="form-control" id="nombre" placeholder="ej. juan pérez" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="inputEdad" class="form-label">Edad</label>
+                        <input type="number" class="form-control" id="edad" min=1 max=120 placeholder="ej. 68" required>
+                    </div>
+                    <div class="col-6">
+                        <label for="inputCorreo" class="form-label">Correo Electrónico</label>
+                        <input type="email" class="form-control" id="correo" placeholder="ej. correo@mail.com" required>
+                    </div>
+                    <div class="col-6">
+                        <label for="inputTelefono" class="form-label">Teléfono</label>
+                        <input type="number" class="form-control" id="telefono" maxlength="9" pattern="[0-9]{9}" placeholder="ej. 12345678" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="inputState" class="form-label">Region</label>
+                        <select id="region" class="form-select" required>   
+                        <option value="" selected>Seleccione una región</option>
+                            <option>Arica y Parinacota</option>
+                            <option>Tarapacá</option>
+                            <option>Antofagasta</option>
+                            <option>Atacama</option>
+                            <option>Coquimbo</option>
+                            <option>Valparaíso</option>
+                            <option>Metropolitana de Santiago</option>
+                            <option>O'Higgins</option>
+                            <option>Maule</option>
+                            <option>Ñuble</option>
+                            <option>Biobío</option>
+                            <option>La Araucanía</option>
+                            <option>Los Ríos</option>
+                            <option>Los Lagos</option>
+                            <option>Aysén</option>
+                            <option>Magallanes</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="inputState" class="form-label">Comunas</label>
+                        <select id="comuna" class="form-select" required>
+                        <option value="" selected>Comunas</option>
+                        <option>No aplica</option>
+                        <option>Santiago</option>
+                        <option>Providencia</option>
+                        <option>Las Condes</option>
+                        <option>Ñuñoa</option>
+                        <option>Maipú</option>
+                        <option>Puente Alto</option>
+                        <option>La Florida</option>
+                        <option>San Bernardo</option>
+                        <option>Peñalolén</option>
+                        <option>Recoleta</option>
+                        <option>Independencia</option>
+                        <option>Estación Central</option>
+                        <option>Lo Barnechea</option>
+                        <option>Vitacura</option>
+                        <option>Quilicura</option>
+                        <option>Pudahuel</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="inputNombreCont" class="form-label">Nombre contacto(familiar)</label>
+                        <input type="text" class="form-control" id="nombreCon" placeholder="ej. juan pérez" required>
+                    </div>
+                    <div class="col-6">
+                        <label for="inputTelefonoCont" class="form-label">Teléfono contacto</label>
+                        <input type="number" class="form-control" id="telefonoCon" maxlength="9" pattern="[0-9]{9}" placeholder="ej. 12345678" required>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="inputPassword" class="form-label">Crear contraseña</label>
+                        <input type="password" class="form-control" id="clave" minlength="8" placeholder="Mínimo 8 caracteres" required>
+                        <div class="form-text">Debe tener al menos 8 caracteres.</div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label for="inputPassword2" class="form-label">Confirmar contraseña</label>
+                        <input type="password" class="form-control" id="confirmar" placeholder="Repita su contraseña" required>
+                    </div>
+
+                <div class="col-sm-12 col-md-12 col-lg-12 col-xl-12 pb-3 text-center "><h2>Ya estamos terminando, solo faltan estas preguntas</h2></div>
+                    <div class="col-md-6">
+                        <label for="inputState" class="form-label">¿Sabes usar WhatsApp?</label></label>
+                        <select id="SabeWsp" class="form-select" required>
+                        <option value="" selected>seleccione una respuesta</option>
+                        <option>No</option>
+                        <option>Un poco</option>
+                        <option>Si</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="inputState" class="form-label">¿has hecho videollamadas?</label>
+                        <select id="SabeVideollamadas" class="form-select" required>
+                        <option value="" selected>seleccione una respuesta</option>
+                        <option>No</option>
+                        <option>Un poco</option>
+                        <option>Si</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="inputState" class="form-label">¿Has usado la Clave Única?</label>
+                        <select id="UsaClaveUnica" class="form-select" required>
+                        <option value="" selected>seleccione una respuesta</option>
+                        <option>No</option>
+                        <option>Un poco</option>
+                        <option>Si</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="inputState" class="form-label">¿has pagado cuentas por internet?</label>
+                        <select id="PagadoCuentas" class="form-select" required>
+                        <option value="" selected>seleccione una respuesta</option>
+                        <option>No</option>
+                        <option>Un poco</option>
+                        <option>Si</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="inputState" class="form-label">¿Sabes reconocer un posible fraude o estafa?</label>
+                        <select id="ReconoceFraude" class="form-select" required>
+                        <option value="" selected>seleccione una respuesta</option>
+                        <option>No</option>
+                        <option>Un poco</option>
+                        <option>Si</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="inputState" class="form-label">¿Cuanta confianza tienes al navegar?</label>
+                        <select id="ConfianzaNavegar" class="form-select" required>
+                        <option value="" selected>seleccione una respuesta</option>
+                        <option>Poca</option>
+                        <option>Media</option>
+                        <option>Mucha</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn" style="font-size: 1.7rem; font-family: 'Lexend', sans-serif; background-color: #51bb86; color: white;">
+                        Guardar información de registro
+                    </button>
+                </form>
+                <p id="mensaje"></p>                
+        </div>
+    </main>
+    <footer>
+        <div class="row text-center text-white pt-3 pb-3 mt-3" style="background-color: #51bb86">
+            <div class="col-sm-12 col-md-12 col-lg-12 col-xl-12">
+                &copy;2026 Mayor Conectados - Todos los derechos reservados
+            </div>
+        </div>
+    </footer>
+<script src="js/form.js"></script>
+</body>
+
+</html>
+
